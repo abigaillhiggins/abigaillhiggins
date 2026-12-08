@@ -8,10 +8,6 @@
   </a>
 </p>
 
-🎓 Mechatronic Systems Engineer from ANU  
-🧠 Infra and systems engineering  
-💻 Building for a new era  
-🌏 Based in Canberra | 🇦🇺
 
 ---
 
